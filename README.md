@@ -1,30 +1,44 @@
-# <img src="img/app-icon.png" alt="Hide/Show Window Alfred Workflow Icon" width="45" align="center"/> Hide - Show Windows | Alfred Workflow
-
-Take control of your workspace by hiding all windows, keeping only the front window visible, and restoring everything effortlessly.
+<div align="center">
+	<img src="docs/images/icon.png"
+		title="Hide All - Show All" alt="Hide All - Show All Icon"
+        width="120"/>
+	<h1>Hide All - Show All | Alfred Workflow</h1>
+	<p>
+        Hide everything except the app you're working in, and bring it all back.
+	</p>
+</div>
 
 ## Download
 
+<a href='https://ko-fi.com/vanstrouble' target='_blank'><img height='36' align='right' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi1.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
+
 - Available on the Alfred Gallery. [Get it here](https://alfred.app/workflows/vanstrouble/hide-show-windows/).
-- You can also download it [from GitHub here](https://github.com/vanstrouble/hide-show-alfred-workflow/releases/latest).
+- Download it directly [from GitHub here](https://github.com/vanstrouble/hide-show-alfred-workflow/releases/latest).
 
 ## Usage
 
-### Hide all active windows except the frontmost one (hideall)
+### Hide others
 
-<img src="img/hideall.png" alt="Alfred hide all windows except the frontmost one image" width="530"/>
+Hides all windows except those of the frontmost app.
 
-Hide all active windows except the frontmost one:
+<img src="docs/images/hideall.png" alt="Alfred hide all windows except the frontmost one image" width="530"/>
 
-- **Keyword:** `hideall`
+Keyword: `hideall`
 
-Hold the **Command (⌘)** key while running `hideall` to hide all active windows and collaps Finder windows.
+| Key | Action |
+|---|---|
+| <kbd>↩</kbd> | Hide all other apps |
+| <kbd>⌘</kbd><kbd>↩</kbd> | Hide all other apps and minimize all Finder windows |windows.
 
-### Show all hidden windows (showall)
+### Show all
 
-<img src="img/showall.png" alt="Alfred show all windows image" width="530"/>
+Shows all hidden windows.
 
-Show all active windows in all desktops:
+<img src="docs/images/showall.png" alt="Alfred show all windows image" width="530"/>
 
-- **Keyword:** `showall`
+Keyword: `showall`
 
-Hold the **Command (⌘)** key while running the command to also show any collapsed Finder windows.
+| Key | Action |
+|---|---|
+| <kbd>↩</kbd> | Show all hidden apps |
+| <kbd>⌘</kbd><kbd>↩</kbd> | Show all hidden apps and restore all minimized Finder windows |
